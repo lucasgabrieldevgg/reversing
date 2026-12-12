@@ -1,4 +1,10 @@
+<p align="center"><img src="assets/logo.svg" width="72" alt="reversing logo"></p>
+
 # reversing
+
+> Reverse engineering for AI agents — identify first, prove every claim.
+
+**English** · [Português](README.pt-BR.md)
 
 A big skill for **reverse engineering** — the discipline AI agents need when there is no source: CTF binaries, crackmes, unknown APKs, packed executables, custom VMs, firmware, protocols, and defensive malware analysis. Born from merging the best RE skills found in the open ecosystem (the stage-gated router packs, the CTF technique corpora, the agent methodology frameworks, the VM playbooks, and the emulation-first toolkits) into one discipline: identify before interpreting, spend cheap probes first, let the program compute the answer, and prove every claim with an address.
 
