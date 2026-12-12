@@ -11,7 +11,7 @@ modes impossible: skipping triage, and grinding a stalled approach.
 
 ## O que é (PT-BR)
 
-Uma big skill de **engenharia reversa** para agentes de IA — para quando não existe código-fonte: binários de CTF, crackmes, APKs desconhecidos, executables empacotados, VMs customizadas, firmware, protocolos e análise defensiva de malware. Síntese profissional das melhores skills de REA do ecossistema aberto (zhaoxuya520/reverse-skill, ljagiello/ctf-skills, wshobson/agents, yaklang/hack-skills, p4nda0s/reverse-skills + conceito do Trail of Bits), com licenças verificadas 1:1 e crédito em todas as superfícies — o mesmo processo das skills anteriores da coleção.
+Uma big skill de **engenharia reversa** para agentes de IA — para quando não existe código-fonte: binários de CTF, crackmes, APKs desconhecidos, executables empacotados, VMs customizadas, firmware, protocolos e análise defensiva de malware. Síntese profissional das melhores skills de RE do ecossistema aberto (zhaoxuya520/reverse-skill, ljagiello/ctf-skills, wshobson/agents, yaklang/hack-skills, p4nda0s/reverse-skills + conceito do Trail of Bits), com licenças verificadas 1:1 e crédito em todas as superfícies — o mesmo processo das skills anteriores da coleção.
 
 ## What's inside
 
