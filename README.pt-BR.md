@@ -21,6 +21,8 @@ Instale a skill no seu host (Claude Code / GLM / qualquer host de `SKILL.md`) se
 A documentação completa (método, referências, verificação e atribuição) está
 no [README em inglês](README.md) — esta página é o resumo em português.
 
+Síntese das melhores skills de RE do ecossistema aberto, com licenças verificadas e crédito em todas as superfícies — o mesmo processo das skills anteriores da coleção.
+
 ## Licença
 
 MIT para o conteúdo original deste repositório. Material upstream incorporado mantém suas próprias licenças — veja [ATTRIBUTION.md](ATTRIBUTION.md) e [LICENSE](LICENSE).
