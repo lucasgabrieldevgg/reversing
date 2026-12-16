@@ -36,7 +36,7 @@ Plus a Cursor rules export at `exports/reversing.mdc` and 12 eval cases in `eval
 
 **Claude Code / GLM / any SKILL.md host:**
 ```bash
-git clone https://github.com/lucasgabrieldevgg/reversing.git ~/.claude/skills/reversing
+git clone https://github.com/lucsdevgg/reversing.git ~/.claude/skills/reversing
 ```
 
 **Cursor:** copy `exports/reversing.mdc` to `.cursor/rules/reversing.mdc`.
